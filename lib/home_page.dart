@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'latihan61_provider/daftar_karyawan_page.dart';
+import 'latihan62_riverpod/penggajian_page.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -20,6 +21,12 @@ class HomePage extends StatelessWidget {
             title: const Text('Latihan 6.1 Cuti (Provider)'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => _buka(context, const DaftarKaryawanPage()),
+          ),
+          ListTile(
+            leading: const Icon(Icons.payments),
+            title: const Text('Latihan 6.2 Penggajian (Riverpod)'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => _buka(context, const PenggajianPage()),
           ),
         ],
       ),
