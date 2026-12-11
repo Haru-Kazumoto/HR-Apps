@@ -1,7 +1,16 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+import 'home_page.dart';
+import 'latihan61_provider/cuti_notifier.dart';
 
 void main() {
-  runApp(const AplikasiHR());
+  runApp(
+    ChangeNotifierProvider(
+      create: (_) => CutiNotifier(),
+      child: const AplikasiHR(),
+    ),
+  );
 }
 
 class AplikasiHR extends StatelessWidget {
@@ -9,9 +18,6 @@ class AplikasiHR extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      title: 'Aplikasi HR',
-      home: Scaffold(body: Center(child: Text('Aplikasi HR BAB 6'))),
-    );
+    return const MaterialApp(title: 'Aplikasi HR', home: HomePage());
   }
 }
